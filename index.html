@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabriella Grecco · Applied AI builder</title>
+<meta name="description" content="I build agents, automations and digital products with AI. Before automating a process, I worked inside it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gabriellagrecco.github.io/portfolio/">
+<meta property="og:title" content="Gabriella Grecco · Applied AI builder">
+<meta property="og:description" content="I build agents, automations and digital products with AI. Before automating a process, I worked inside it.">
+<meta property="og:image" content="https://gabriellagrecco.github.io/portfolio/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+(function(){
+  var q=new URLSearchParams(location.search).get('lang');
+  var nav=(navigator.language||'').toLowerCase().indexOf('pt')===0?'pt':'en';
+  document.documentElement.lang=(q==='pt'||q==='en')?q:nav;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..700;1,62..125,300..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="estilo.css?v=2026-12-27n">
+<link rel="icon" href="logo/favicon-32.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <img src="logo/assinatura.svg" alt="Gabriella Grecco" width="190" height="30">
+    <div class="topo-acoes"><button id="movimento" type="button" aria-pressed="false"><i aria-hidden="true"></i><span class="so-leitor"><span lang="pt">Pausar movimento</span><span lang="en">Pause motion</span></span></button><button id="idioma" type="button"><span lang="pt">EN</span><span lang="en">PT</span></button></div>
+  </div>
+</header>
+<main>
+
+<section id="abertura">
+  <div class="mural" aria-hidden="true"><div class="mural-plano">
+    <div class="mural-col"><div class="mural-fita" style="--t:66s"><div class="jn"><i class="jn-barra"></i><img src="img/mural/fluxos.webp" width="1200" height="552" alt=""></div><img class="i3" src="img/3d/mural-pix.webp" width="800" height="1640" alt=""><div class="jn"><i class="jn-barra"></i><img src="img/paginas/gole.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/muse.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/regma/calendario.webp" width="1280" height="720" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/mural/fluxos.webp" width="1200" height="552" alt=""></div><img class="i3" src="img/3d/mural-pix.webp" width="800" height="1640" alt=""><div class="jn"><i class="jn-barra"></i><img src="img/paginas/gole.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/muse.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/regma/calendario.webp" width="1280" height="720" alt=""></div></div></div>
+    <div class="mural-col"><div class="mural-fita" style="--t:74s"><div class="jn"><i class="jn-barra"></i><img src="img/regma/calendario.webp" width="1280" height="720" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/membros.webp" width="1200" height="750" alt=""></div><div class="jn jn-nua"><i class="jn-barra"></i><img src="img/regma/painel.webp" width="1280" height="800" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/mural/fluxos.webp" width="1200" height="552" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/muse.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/gole.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/regma/calendario.webp" width="1280" height="720" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/membros.webp" width="1200" height="750" alt=""></div><div class="jn jn-nua"><i class="jn-barra"></i><img src="img/regma/painel.webp" width="1280" height="800" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/mural/fluxos.webp" width="1200" height="552" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/muse.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/gole.webp" width="1200" height="750" alt=""></div></div></div>
+    <div class="mural-col"><div class="mural-fita" style="--t:62s"><div class="jn jn-nua"><i class="jn-barra"></i><img src="img/regma/painel.webp" width="1280" height="800" alt=""></div><img class="i3" src="img/3d/mural-agente.webp" width="800" height="1640" alt=""><div class="jn"><i class="jn-barra"></i><img src="img/paginas/membros.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/mural/fluxos.webp" width="1200" height="552" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/gole.webp" width="1200" height="750" alt=""></div><div class="jn jn-nua"><i class="jn-barra"></i><img src="img/regma/painel.webp" width="1280" height="800" alt=""></div><img class="i3" src="img/3d/mural-agente.webp" width="800" height="1640" alt=""><div class="jn"><i class="jn-barra"></i><img src="img/paginas/membros.webp" width="1200" height="750" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/mural/fluxos.webp" width="1200" height="552" alt=""></div><div class="jn"><i class="jn-barra"></i><img src="img/paginas/gole.webp" width="1200" height="750" alt=""></div></div></div>
+    <div class="retrato-carta"><img src="img/mural/retrato.webp" width="760" height="1141" alt="" fetchpriority="high"></div>
+  </div></div>
+  <div class="wrap">
+    <div class="abertura-texto">
+      <p class="palco-nome">Gabriella Grecco, Applied AI builder</p>
+      <h1><span lang="pt"><i>Construo agentes, automações</i> <b>e produtos digitais com IA.</b></span><span lang="en"><i>I build agents, automations</i> <b>and digital products with AI.</b></span></h1>
+      <p class="apoio"><span lang="pt">Antes de automatizar um processo, eu trabalhei dentro dele.</span><span lang="en">Before automating a process, I worked inside it.</span></p>
+      <p class="acoes"><a class="bt bt-cheio" href="#agente"><span lang="pt">Ver o que construí</span><span lang="en">See what I built</span></a><a class="bt" href="#contato"><span lang="pt">Falar comigo</span><span lang="en">Get in touch</span></a></p>
+    </div>
+  </div>
+  <nav class="indice" aria-label="Casos"><ol class="wrap">
+    <li><a href="#agente"><b><span lang="pt">Agente comercial</span><span lang="en">Sales agent</span></b><small><span lang="pt">WhatsApp e CRM</span><span lang="en">WhatsApp and CRM</span></small></a></li>
+    <li><a href="#regua"><b><span lang="pt">Régua de cobrança</span><span lang="en">Payment reminders</span></b><small><span lang="pt">Pix e boleto no WhatsApp</span><span lang="en">Pix and bank slip on WhatsApp</span></small></a></li>
+    <li><a href="#regma"><b>Regma</b><small><span lang="pt">SaaS para agências</span><span lang="en">A SaaS for agencies</span></small></a></li>
+    <li><a href="#paginas"><b><span lang="pt">Páginas de venda</span><span lang="en">Sales pages</span></b><small><span lang="pt">Página, formulário e CRM</span><span lang="en">Page, form and CRM</span></small></a></li>
+    <li><a href="#tambem"><b><span lang="pt">GPTs e automações</span><span lang="en">GPTs and automations</span></b><small><span lang="pt">n8n, ManyChat e código</span><span lang="en">n8n, ManyChat and code</span></small></a></li>
+  </ol></nav>
+</section>
+
+<section id="agente" class="palco s-floresta">
+  <div class="wrap">
+    <header class="palco-topo">
+      <div><p class="palco-nome"><span lang="pt">Agente comercial</span><span lang="en">Sales agent</span> <span class="selo-ia"><span lang="pt">Sistema de IA</span><span lang="en">AI system</span></span></p><h2><span lang="pt"><i>Da primeira mensagem</i> <b>à reunião</b></span><span lang="en"><i>From first message</i> <b>to meeting</b></span></h2></div>
+      <p class="lide"><span lang="pt">Ele conduz a conversa no WhatsApp do primeiro contato até a decisão.</span><span lang="en">It runs the WhatsApp conversation from first contact to decision.</span></p>
+    </header>
+    <div id="reprodutor"></div>
+    <div class="resultado">
+      <p class="resultado-nota"><span lang="pt">Primeiro uso: reativar leads parados na base, em cinco semanas.</span><span lang="en">First use: reactivating dormant leads in the CRM, over five weeks.</span></p>
+      <p><strong>177</strong><span lang="pt">conversas conduzidas</span><span lang="en">conversations held</span></p>
+      <p><strong>24</strong><span lang="pt">leads até a qualificação</span><span lang="en">leads brought to qualification</span></p>
+      <p><strong>12</strong><span lang="pt">passados para a equipe</span><span lang="en">handed to the team</span></p>
+    </div>
+    <details class="detalhe"><summary><span><span lang="pt">Como ele é montado</span><span lang="en">How it's put together</span></span></summary><div class="detalhe-corpo">
+<p class="detalhe-texto"><span lang="pt">Faz perguntas no método NEPQ para entender a dor e o momento do lead, identifica o produto que encaixa e trata as objeções no caminho. No produto de alto ticket, qualifica até o ponto em que vale uma conversa com a equipe, convida para a call e pergunta o melhor horário; na hora de fechar a data, passa para uma pessoa. No produto vendido por link, explica tudo e envia o link de pagamento.</span><span lang="en">It asks NEPQ-style questions to understand the lead's pain and timing, finds the product that fits and handles objections along the way. For the high-ticket product, it qualifies until a call with the team is worth it, invites the lead and asks for the best time; when it comes to setting the date, it hands over to a person. For the product sold by link, it explains everything and sends the payment link.</span></p><div class="fatos">
+        <p><strong>18</strong><span lang="pt">blocos de instrução</span><span lang="en">instruction blocks</span></p>
+        <p><strong>8</strong><span lang="pt">ferramentas ligadas ao CRM e ao WhatsApp</span><span lang="en">tools wired to the CRM and WhatsApp</span></p>
+        <p><strong>9</strong><span lang="pt">mapeamentos de CRM</span><span lang="en">CRM mappings</span></p>
+        <p><strong>16</strong><span lang="pt">versões publicadas</span><span lang="en">published versions</span></p>
+      </div><p class="nota"><span lang="pt">Construído no Clint, o CRM da operação.</span><span lang="en">Built on Clint, the operation's CRM.</span></p><h3><span lang="pt">Seis decisões de projeto</span><span lang="en">Six design decisions</span></h3><ol class="decisoes">
+        <li>
+          <strong><span lang="pt">Conhecimento separado de comportamento.</span><span lang="en">Knowledge kept apart from behavior.</span></strong>
+          <span lang="pt">Produto, preço, objeções e materiais ficam em blocos próprios, fora das regras de conversa. Mudar a turma ou o preço não mexe em como o agente conduz.</span>
+          <span lang="en">Product, pricing, objections and materials live in their own blocks, outside the conversation rules. Changing a cohort or a price doesn't touch how the agent leads the conversation.</span>
+        </li>
+        <li>
+          <strong><span lang="pt">O que foge do comercial tem regra própria.</span><span lang="en">Anything outside sales has its own rules.</span></strong>
+          <span lang="pt">Um bloco define o escopo e outro traz exemplos. Nesses casos o agente não improvisa: acolhe e chama a equipe.</span>
+          <span lang="en">One block defines the scope, another gives examples. In those cases the agent doesn't improvise: it acknowledges the person and calls the team.</span>
+        </li>
+        <li>
+          <strong><span lang="pt">Uma trava antes do convite.</span><span lang="en">A gate before the invite.</span></strong>
+          <span lang="pt">O agente só oferece a conversa com a equipe quando cinco critérios estão claros: aderência, dor, impacto, objetivo e prioridade.</span>
+          <span lang="en">The agent only offers a call with the team once five criteria are clear: fit, pain, impact, goal and priority.</span>
+        </li>
+        <li>
+          <strong><span lang="pt">Continuidade.</span><span lang="en">Continuity.</span></strong>
+          <span lang="pt">Antes de responder, ele lê o histórico do contato. Quem já conversou não recebe a apresentação de novo.</span>
+          <span lang="en">Before replying, it reads the contact's history. Someone who already talked to it doesn't get the intro again.</span>
+        </li>
+        <li>
+          <strong><span lang="pt">Follow-up antes de a janela fechar.</span><span lang="en">Follow-up before the window closes.</span></strong>
+          <span lang="pt">Se o lead não responde a última mensagem, o agente volta a chamar antes de completar 24 horas. Depois disso, o WhatsApp só aceita template aprovado.</span>
+          <span lang="en">If a lead doesn't answer the last message, the agent reaches out again before 24 hours pass. After that, WhatsApp only accepts an approved template.</span>
+        </li>
+        <li>
+          <strong><span lang="pt">Valor antes do preço.</span><span lang="en">Value before price.</span></strong>
+          <span lang="pt">Se o lead pergunta quanto custa logo de cara, o agente acolhe e faz uma pergunta antes. O investimento só aparece depois de entender a dor e mostrar o que o programa resolve.</span>
+          <span lang="en">If a lead asks the price right away, the agent acknowledges it and asks one question first. The investment only comes after understanding the pain and showing what the program solves.</span>
+        </li>
+      </ol>
+</div></details>
+  </div>
+</section>
+
+<section id="regua" class="palco s-terracota">
+  <div class="wrap">
+    <div class="regua-cena">
+      <div class="regua-texto">
+        <p class="palco-nome"><span lang="pt">Régua de cobrança</span><span lang="en">Payment reminders</span> <span class="selo-auto"><span lang="pt">Automação em n8n</span><span lang="en">Built in n8n</span></span></p>
+        <h2><span lang="pt"><i>Cobrança que avisa</i> <b>antes de vencer</b></span><span lang="en"><i>Reminders</i> <b>before the due date</b></span></h2>
+        <p class="lide">
+        <span lang="pt">Uma régua de cobrança no WhatsApp: avisa antes do vencimento, envia o código do Pix ou do boleto quando a pessoa toca no botão e registra quem confirmou o pagamento.</span>
+        <span lang="en">A payment reminder flow on WhatsApp: it warns before the due date, sends the Pix or bank slip code when the person taps a button, and records who confirmed payment.</span>
+      </p>
+        <p class="legenda-real"><span lang="pt">Telas reais dos meus testes no WhatsApp. Cobri os códigos de pagamento e o nome da empresa.</span><span lang="en">Real screens from my own tests on WhatsApp. Payment codes and the company name are covered.</span></p>
+      </div>
+      <div class="regua-fones">
+        <picture><source media="(max-width:1180px)" srcset="img/3d/regua-solo.webp"><img class="i3 " src="img/3d/regua.webp" width="1640" height="1560" alt="Dois celulares com testes reais no WhatsApp: no primeiro, a pessoa toca em Código Pix e recebe o código na hora; no segundo, pede o código do boleto de uma parcela vencida" loading="lazy"></picture>
+      </div>
+    </div>
+  </div>
+  <div class="regua-base"><div class="wrap">
+    <details class="detalhe"><summary><span><span lang="pt">Como foi montado</span><span lang="en">How it was built</span></span></summary><div class="detalhe-corpo">
+<div class="fluxos">
+        <div class="fluxo">
+          <p class="rotulo"><i class="ic ic-workflow" aria-hidden="true"></i><span lang="pt">Fluxo 1 · Envio diário</span><span lang="en">Flow 1 · Daily send</span></p>
+          <ol>
+            <li class="gatilho"><i class="ic ic-clock" aria-hidden="true"></i><span lang="pt">Todo dia às 9h</span><span lang="en">Every day at 9am</span></li>
+            <li><i class="ic ic-table" aria-hidden="true"></i><span lang="pt">Lê parcelas, cadastro e pagamentos</span><span lang="en">Reads installments, records and payments</span></li>
+            <li><i class="ic ic-git-branch" aria-hidden="true"></i><span lang="pt">Decide quem recebe aviso</span><span lang="en">Decides who gets a reminder</span></li>
+            <li><i class="ic ic-database" aria-hidden="true"></i><span lang="pt">Busca o contato no CRM</span><span lang="en">Looks up the contact in the CRM</span></li>
+            <li><i class="ic ic-pen-line" aria-hidden="true"></i><span lang="pt">Monta a mensagem</span><span lang="en">Builds the message</span></li>
+            <li><i class="ic ic-send" aria-hidden="true"></i><span lang="pt">Envia o template no WhatsApp</span><span lang="en">Sends the WhatsApp template</span></li>
+            <li><i class="ic ic-list-checks" aria-hidden="true"></i><span lang="pt">Registra no log</span><span lang="en">Writes to the log</span></li>
+          </ol>
+        </div>
+        <div class="fluxo">
+          <p class="rotulo"><i class="ic ic-workflow" aria-hidden="true"></i><span lang="pt">Fluxo 2 · Respostas</span><span lang="en">Flow 2 · Replies</span></p>
+          <ol>
+            <li class="gatilho"><i class="ic ic-webhook" aria-hidden="true"></i><span lang="pt">Recebe a resposta</span><span lang="en">Receives the reply</span></li>
+            <li><i class="ic ic-table" aria-hidden="true"></i><span lang="pt">Lê parcelas, cadastro e pagamentos</span><span lang="en">Reads installments, records and payments</span></li>
+            <li><i class="ic ic-pen-line" aria-hidden="true"></i><span lang="pt">Monta a resposta</span><span lang="en">Builds the reply</span></li>
+            <li><i class="ic ic-git-branch" aria-hidden="true"></i><span lang="pt">É aviso de pagamento?</span><span lang="en">Is it a payment notice?</span></li>
+            <li class="ramo"><span><i class="ic ic-table" aria-hidden="true"></i><span lang="pt">Sim: registra na planilha</span><span lang="en">Yes: logs it in the sheet</span></span><span><i class="ic ic-repeat" aria-hidden="true"></i><span lang="pt">Não: envia as mensagens, uma de cada vez</span><span lang="en">No: sends the messages one at a time</span></span></li>
+          </ol>
+        </div>
+      </div>
+    <div class="colunas">
+      <div>
+        <h3><span lang="pt">Com o quê</span><span lang="en">Built with</span></h3>
+        <p><span lang="pt">n8n, Google Sheets, templates do WhatsApp pela API do CRM e Python para transformar PDFs em dados.</span><span lang="en">n8n, Google Sheets, WhatsApp templates through the CRM API, and Python to turn PDFs into data.</span></p>
+      </div>
+      <div>
+        <h3><span lang="pt">O que fica com gente</span><span lang="en">What stays human</span></h3>
+        <p><span lang="pt">A conferência e a renegociação. Quando a pessoa avisa que pagou, a equipe pede o comprovante e dá baixa. Quando alguém precisa de outro acordo, a régua para e uma pessoa responsável pelo comercial assume a conversa.</span><span lang="en">Checking and renegotiating. When someone says they have paid, the team asks for the receipt and closes the installment. When someone needs a new arrangement, the flow stops and a person from the sales team takes over.</span></p>
+      </div>
+    </div>
+</div></details>
+  </div></div>
+</section>
+
+<section id="regma" class="palco s-noite">
+  <div class="wrap">
+    <header class="palco-topo">
+      <div><p class="palco-nome">Regma </p><h2><span lang="pt"><i>A agência inteira</i> <b>num lugar só</b></span><span lang="en"><i>The whole agency</i> <b>in one place</b></span></h2></div>
+      <p class="lide"><span lang="pt">O Regma junta CRM, editorial, aprovação de conteúdo, WhatsApp, e-mail e automações. O cliente da agência aprova o post pelo celular, por um link.</span><span lang="en">Regma brings CRM, editorial, content approval, WhatsApp, email and automations together. The agency's client approves posts on their phone, through a link.</span></p>
+    </header>
+  </div>
+  <figure class="cena cena-larga">
+    <div class="c3"><img class="i3 c3-larga" lang="pt" src="img/3d/regma-pt.webp" width="2500" height="1480" alt="Monitor com o calendário de conteúdo do Regma, notebook com o painel da agência e celular com o pedido de aprovação no WhatsApp" loading="lazy"><img class="i3 c3-larga" lang="en" src="img/3d/regma-en.webp" width="2500" height="1480" alt="Monitor with the Regma content calendar, laptop with the agency dashboard and phone with the approval request on WhatsApp" loading="lazy"><div class="c3-solo"><img class="i3 " src="img/3d/solo-cal.webp" width="1300" height="1080" alt="Monitor com o calendário de conteúdo do Regma" loading="lazy"><img class="i3 " src="img/3d/solo-painel.webp" width="1200" height="860" alt="Notebook com o painel da agência no Regma" loading="lazy"><img class="i3 " lang="pt" src="img/3d/solo-chat-pt.webp" width="620" height="1180" alt="Celular com o pedido de aprovação no WhatsApp" loading="lazy"><img class="i3 " lang="en" src="img/3d/solo-chat-en.webp" width="620" height="1180" alt="Phone with the approval request on WhatsApp" loading="lazy"></div></div>
+    <figcaption><span lang="pt">Computadores: telas reais do Regma, com cliente, títulos e números de exemplo. Celular: simulação.</span><span lang="en">Computers: real Regma screens, with a sample client, titles and numbers. Phone: simulation.</span></figcaption>
+  </figure>
+  <div class="wrap">
+    <ul class="legenda lg-4">
+      <li><span class="lg-etapas" aria-hidden="true"><i class="e-atr"></i><i class="e-con"></i><i class="e-cvs"></i></span><span lang="pt">No monitor, o calendário do cliente: cada peça com o formato, as redes e a etapa do funil que trabalha.</span><span lang="en">On the monitor, the client's calendar: each piece with its format, channels and the funnel stage it works on.</span></li>
+      <li><span class="lg-painel" aria-hidden="true"></span><span lang="pt">No notebook, o painel da agência: o que passou da data, o que espera o cliente e o que está pronto para publicar.</span><span lang="en">On the laptop, the agency's dashboard: what is past due, what is waiting on the client and what is ready to publish.</span></li>
+      <li><span class="lg-aceso" aria-hidden="true"></span><span lang="pt">No celular, a peça chega ao cliente pelo WhatsApp, com um link. Ele abre, aprova ou pede ajuste.</span><span lang="en">On the phone, the piece reaches the client over WhatsApp, with a link. They open it and approve or ask for changes.</span></li>
+      <li><b class="chip-ia"><span lang="pt">IA</span><span lang="en">AI</span></b><span lang="pt">As pautas da semana seguinte saem com ajuda da IA, sugeridas a partir da estratégia do cliente (DNA, personas, SWOT e linhas editoriais), sem repetir títulos recentes.</span><span lang="en">Next week's topics come with AI's help, suggested from the client's strategy (DNA, personas, SWOT and editorial lines), without repeating recent titles.</span></li>
+    </ul>
+    <details class="detalhe"><summary><span><span lang="pt">Como foi construído</span><span lang="en">How it was built</span></span></summary><div class="detalhe-corpo">
+<p class="detalhe-texto"><span lang="pt">Agência de marketing trabalha espalhada: planejamento num lugar, calendário em outro, aprovação do cliente perdida numa conversa de WhatsApp.</span><span lang="en">Marketing agencies work scattered: planning in one place, the calendar in another, client approval lost in a WhatsApp thread.</span></p><div class="fatos">
+      <p><strong>59</strong><span lang="pt">modelos de dados</span><span lang="en">data models</span></p>
+      <p><strong>130+</strong><span lang="pt">rotas de API</span><span lang="en">API routes</span></p>
+      <p><strong>1</strong><span lang="pt">pessoa, com agentes de código</span><span lang="en">person, with coding agents</span></p>
+      <p><strong>v1</strong><span lang="pt">em desenvolvimento, já usada com um cliente</span><span lang="en">in development, already used with a client</span></p>
+    </div><ol class="decisoes">
+      <li>
+        <strong><span lang="pt">Dois portais: o workspace da agência e o portal do cliente.</span><span lang="en">Two portals: the agency workspace and the client portal.</span></strong>
+        <span lang="pt">A agência trabalha no workspace. O cliente entra no portal do cliente, com acesso próprio, e vê só a estratégia, os conteúdos para aprovar e os materiais dele. Como os acessos são separados, a sessão do cliente não abre o workspace.</span>
+        <span lang="en">The agency works in the workspace. The client signs in to the client portal with separate access and sees only their strategy, the content to approve and their materials. Because access is separate, a client session cannot open the workspace.</span>
+      </li>
+      <li>
+        <strong><span lang="pt">Aprovação pelo WhatsApp, não por e-mail.</span><span lang="en">Approval over WhatsApp, not email.</span></strong>
+        <span lang="pt">Cliente de agência não abre e-mail nem aprende ferramenta nova. A notificação com link direto resolve a etapa em que o processo travava.</span>
+        <span lang="en">Agency clients don't open email or learn new tools. A notification with a direct link fixes the step where the process used to stall.</span>
+      </li>
+      <li>
+        <strong><span lang="pt">Servidor de WhatsApp próprio, decidido pela margem.</span><span lang="en">Own WhatsApp server, chosen for margin.</span></strong>
+        <span lang="pt">Sessão de WhatsApp não sobrevive em serverless, e provedor pago cobra por número. Um servidor próprio segura dezenas de números por custo fixo.</span>
+        <span lang="en">A WhatsApp session doesn't survive serverless, and paid providers charge per number. A self-hosted server holds dozens of numbers at a fixed cost.</span>
+      </li>
+    </ol><p class="stack-linha">Next.js · TypeScript · PostgreSQL · Prisma · Supabase · Vercel · Claude API · Evolution API</p>
+</div></details>
+    <p><a class="link-seta" href="https://github.com/gabriellagrecco/regma-case-study"><span lang="pt">O código é privado. A arquitetura e as decisões estão no estudo de caso no GitHub</span><span lang="en">The code is private. The architecture and decisions are in the case study on GitHub</span> →</a></p>
+  </div>
+</section>
+
+<section id="paginas">
+  <div class="palco pg-mentoria l-mentoria">
+    <div class="luz" aria-hidden="true"></div>
+    <div class="wrap">
+      <header class="palco-topo">
+        <div><p class="palco-nome"><span lang="pt">Páginas de venda</span><span lang="en">Sales pages</span></p><h2><span lang="pt"><i>Da página</i> <b>ao funil de vendas</b></span><span lang="en"><i>From the page</i> <b>to the sales pipeline</b></span></h2></div>
+        <p class="lide"><span lang="pt">Mentoria Evos Club: página de venda, formulário e CRM ligados. Cada aplicação chega ao funil com a origem e as respostas.</span><span lang="en">Evos Club mentorship: sales page, form and CRM, connected. Each application reaches the pipeline with its source and answers.</span></p>
+      </header>
+    </div>
+    <figure class="cena cena-larga" data-vivo>
+      <div class="ap3 c3-larga" data-l="2500" style="aspect-ratio:2500/1480"><div class="vao vao-mon" style="width:1440px;height:810px;--alt:810px;--m:matrix3d(0.7743688,-0.036325462,0,-5.5509878e-05,0.0056360276,0.87666421,0,4.5088221e-06,0,0,1,0,909.83787,111.84943,0,1)"><img class="percorre" src="img/paginas/filme/mentoria-pc.webp" width="1120" height="5678" alt="" loading="lazy"></div><img class="i3" lang="pt" src="img/3d/mentoria-pt.webp" width="2500" height="1480" alt="Monitor com a página de venda da Mentoria Evos Club, celular com o formulário de aplicação e notebook com o lead no funil do CRM" loading="lazy"><img class="i3" lang="en" src="img/3d/mentoria-en.webp" width="2500" height="1480" alt="Monitor with the Evos Club mentorship sales page, phone with the application form and laptop with the lead in the CRM pipeline" loading="lazy"></div>
+      <div class="c3-solo"><div class="ap3 " data-l="1300" style="aspect-ratio:1300/1080"><div class="vao vao-mon" style="width:1440px;height:810px;--alt:810px;--m:matrix3d(0.7852758,-0.0098546396,0,-3.0137132e-05,0.0080007393,0.8181117,0,1.230883e-05,0,0,1,0,67.918593,55.893297,0,1)"><img class="percorre" src="img/paginas/filme/mentoria-pc.webp" width="1120" height="5678" alt="" loading="lazy"></div><img class="i3" src="img/3d/solo-mentoria.webp" width="1300" height="1080" alt="Monitor com a página de venda da Mentoria Evos Club" loading="lazy"></div><img class="i3" src="img/3d/solo-form.webp" width="620" height="1180" alt="Celular com a pergunta 9 de 10 do formulário de aplicação" loading="lazy"><img class="i3" lang="pt" src="img/3d/solo-funil-pt.webp" width="1200" height="860" alt="Notebook com o lead no funil do CRM" loading="lazy"><img class="i3" lang="en" src="img/3d/solo-funil-en.webp" width="1200" height="860" alt="Laptop with the lead in the CRM pipeline" loading="lazy"></div>
+    </figure>
+    <div class="wrap">
+      <ol class="pg-passos">
+      <li><b aria-hidden="true">1</b><span lang="pt">A página de venda. O botão de aplicar já leva a origem do lead para o formulário.</span><span lang="en">The sales page. The apply button already carries the lead's source to the form.</span></li>
+      <li><b aria-hidden="true">2</b><span lang="pt">O formulário próprio: 10 perguntas, uma por tela, com barra de progresso.</span><span lang="en">The custom form: 10 questions, one per screen, with a progress bar.</span></li>
+      <li><b aria-hidden="true">3</b><span lang="pt">O CRM: o contato é criado, o negócio abre no funil e as respostas ficam na nota.</span><span lang="en">The CRM: the contact is created, the deal opens in the pipeline and the answers go into a note.</span></li>
+      </ol>
+      <div class="tira vidro" data-vivo>
+        <div class="tira-pc" aria-hidden="true"><i class="in-barra"></i><div><img class="percorre" src="img/paginas/inteiras/mentoria-pc.webp" width="1440" height="7300" alt="" loading="lazy"></div></div>
+        <div class="tira-cel" aria-hidden="true"><div class="in-fone"><div><img class="percorre" src="img/paginas/inteiras/mentoria-cel.webp" width="600" height="9440" alt="" loading="lazy"></div></div></div>
+        <div class="tira-pe"><h3>Mentoria Evos Club</h3><span class="paleta" aria-hidden="true"><i style="background:#F1EBE0"></i><i style="background:#141E52"></i><i style="background:#0B1230"></i><i style="background:#C9B79F"></i></span><a class="ver" href="img/paginas/inteiras/mentoria-pc.webp" data-ver="mentoria"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </div>
+      <details class="detalhe"><summary><span><span lang="pt">Como foi montado</span><span lang="en">How it was built</span></span></summary><div class="detalhe-corpo">
+<ol class="decisoes">
+      <li>
+        <strong><span lang="pt">O lead é salvo antes do CRM.</span><span lang="en">The lead is saved before the CRM.</span></strong>
+        <span lang="pt">A resposta vai primeiro para uma planilha. Se o CRM falhar, ela não se perde e a equipe recebe um e-mail.</span><span lang="en">The answer goes to a spreadsheet first. If the CRM fails, nothing is lost and the team gets an email.</span>
+      </li>
+      <li>
+        <strong><span lang="pt">A origem vai junto.</span><span lang="en">The source comes along.</span></strong>
+        <span lang="pt">A equipe vê se a pessoa veio da bio, da página ou de uma campanha.</span><span lang="en">The team sees whether the person came from the bio, the page or a campaign.</span>
+      </li>
+      <li>
+        <strong><span lang="pt">Uma pergunta por tela.</span><span lang="en">One question per screen.</span></strong>
+        <span lang="pt">Quem escolhe uma opção já passa para a próxima, sem procurar botão.</span><span lang="en">Choosing an option moves straight to the next question, with no button to look for.</span>
+      </li>
+    </ol><p class="stack-linha">HTML · CSS · JavaScript · Google Apps Script · Google Sheets · <span lang="pt">API do CRM</span><span lang="en">CRM API</span></p>
+</div></details>
+    </div>
+  </div>
+  <div class="vitrines">
+    <article class="vt vt-e l-muse" data-vivo>
+      <div class="luz" aria-hidden="true"></div>
+      <div class="ap3 vt-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.79036791,0.023201369,0,5.7163567e-05,0.041096686,0.72335538,0,-3.705367e-05,0,0,1,0,195.10568,268.93385,0,1)"><img class="percorre" src="img/paginas/filme/muse-pc.webp" width="1120" height="4854" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.47192153,-0.015506433,0,-3.8204774e-05,-0.0063262846,0.54528562,0,2.6680722e-06,0,0,1,0,1594.258,516.93924,0,1)"><img class="percorre" src="img/paginas/filme/muse-cel.webp" width="420" height="5649" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-e.webp" width="2200" height="1480" alt="Página de venda do Muse na prática, no computador e no celular" loading="lazy"></div>
+      <div class="vt-texto vidro"><h3>Muse na prática</h3><p><span lang="pt">Página de venda de um produto digital meu, com checkout.</span><span lang="en">Sales page for a digital product of mine, with checkout.</span></p><div class="vt-pe"><span class="paleta" aria-hidden="true"><i style="background:#F4F6FF"></i><i style="background:#1B62E8"></i><i style="background:#6E5BD6"></i><i style="background:#E2203A"></i><i style="background:#0C1020"></i></span><a class="ver" href="img/paginas/inteiras/muse-pc.webp" data-ver="muse"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div></div>
+    </article>
+    <article class="vt vt-d l-oficio" data-vivo>
+      <div class="luz" aria-hidden="true"></div>
+      <div class="ap3 vt-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.61406128,-0.021436788,0,-5.2815991e-05,-0.11328929,0.66834056,0,-3.4235552e-05,0,0,1,0,968.16379,279.34906,0,1)"><img class="percorre" src="img/paginas/filme/oficio-pc.webp" width="1120" height="2678" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.5690155,0.015870224,0,3.9101083e-05,0.01248217,0.55807838,0,2.7306669e-06,0,0,1,0,278.54385,519.54484,0,1)"><img class="percorre" src="img/paginas/filme/oficio-cel.webp" width="420" height="3985" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-d.webp" width="2200" height="1480" alt="Página da Faculdade Ofício, projeto conceitual, no computador e no celular" loading="lazy"></div>
+      <div class="vt-texto vidro"><h3>Faculdade Ofício</h3><p><span lang="pt">A foto, a cor e os textos mudam com o curso que a pessoa escolhe. A nota do Enem já calcula a mensalidade.</span><span lang="en">Photo, color and copy change with the course you pick. The exam score works out the monthly fee.</span></p><span class="obra"><span lang="pt">Projeto conceitual</span><span lang="en">Concept project</span></span><div class="vt-pe"><span class="paleta" aria-hidden="true"><i style="background:#FFB12B"></i><i style="background:#FF9A7A"></i><i style="background:#9AD4FF"></i><i style="background:#F3DDB3"></i><i style="background:#160D05"></i></span><a class="ver" href="img/paginas/inteiras/oficio-pc.webp" data-ver="oficio"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div></div>
+    </article>
+  </div>
+  <div class="mais" id="todas-as-paginas">
+    <div class="wrap">
+      <div class="mais-topo"><p><span lang="pt">Mais páginas: escritório de advocacia, colégio, área de membros, loja virtual, site de negócio local e clube.</span><span lang="en">More pages: a law firm, a school, a members area, an online store, a local business website and a club.</span></p>
+      <button type="button" class="ver" aria-expanded="true" aria-controls="mais-lista"><span class="m-abre"><span lang="pt">Ver todas as páginas</span><span lang="en">See all pages</span></span><span class="m-fecha"><span lang="pt">Mostrar menos</span><span lang="en">Show less</span></span></button></div>
+      <div class="mais-lista" id="mais-lista">
+      <article class="mp l-advocacia" data-vivo>
+        <div class="luz" aria-hidden="true"></div>
+        <div class="ap3 mp-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.79036791,0.023201369,0,5.7163567e-05,0.041096686,0.72335538,0,-3.705367e-05,0,0,1,0,195.10568,268.93385,0,1)"><img class="percorre" src="img/paginas/filme/advocacia-pc.webp" width="1120" height="4894" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.47192153,-0.015506433,0,-3.8204774e-05,-0.0063262846,0.54528562,0,2.6680722e-06,0,0,1,0,1594.258,516.93924,0,1)"><img class="percorre" src="img/paginas/filme/advocacia-cel.webp" width="420" height="10279" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-e.webp" width="2200" height="1480" alt="Página do escritório Quintela Serrat Advocacia, projeto conceitual, no computador e no celular" loading="lazy"></div>
+        <div class="mp-texto"><h3>Quintela Serrat Advocacia</h3><p><span lang="pt">Página de escritório de advocacia sobre contrato de aluguel, para pedir consulta. Um mostrador calcula a multa pelo mês da saída.</span><span lang="en">Law firm page about rental contracts, in Portuguese, for booking a consultation. A dial works out the early exit fee by month.</span></p><span class="obra"><span lang="pt">Projeto conceitual</span><span lang="en">Concept project</span></span><a class="ver" href="img/paginas/inteiras/advocacia-pc.webp" data-ver="advocacia"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </article>
+      <article class="mp l-colegio" data-vivo>
+        <div class="luz" aria-hidden="true"></div>
+        <div class="ap3 mp-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.61406128,-0.021436788,0,-5.2815991e-05,-0.11328929,0.66834056,0,-3.4235552e-05,0,0,1,0,968.16379,279.34906,0,1)"><img class="percorre" src="img/paginas/filme/colegio-pc.webp" width="1120" height="2809" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.5690155,0.015870224,0,3.9101083e-05,0.01248217,0.55807838,0,2.7306669e-06,0,0,1,0,278.54385,519.54484,0,1)"><img class="percorre" src="img/paginas/filme/colegio-cel.webp" width="420" height="3934" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-d.webp" width="2200" height="1480" alt="Página do colégio Marlow Lane, projeto conceitual, no computador e no celular" loading="lazy"></div>
+        <div class="mp-texto"><h3>Marlow Lane School</h3><p><span lang="pt">Página de um colégio, em inglês, para agendar visita. A&nbsp;idade da criança muda a turma e a mensalidade.</span><span lang="en">School page, in English, for booking a visit. The child’s age changes the class and the fee.</span></p><span class="obra"><span lang="pt">Projeto conceitual</span><span lang="en">Concept project</span></span><a class="ver" href="img/paginas/inteiras/colegio-pc.webp" data-ver="colegio"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </article>
+      <article class="mp l-membros" data-vivo>
+        <div class="luz" aria-hidden="true"></div>
+        <div class="ap3 mp-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.61406128,-0.021436788,0,-5.2815991e-05,-0.11328929,0.66834056,0,-3.4235552e-05,0,0,1,0,968.16379,279.34906,0,1)"><img class="percorre-aula" src="img/paginas/filme/membros-aula-pc.webp" width="1120" height="1426" alt="" loading="lazy"><img class="percorre-vit" src="img/paginas/filme/membros-vit-pc.webp" width="1120" height="1001" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.5690155,0.015870224,0,3.9101083e-05,0.01248217,0.55807838,0,2.7306669e-06,0,0,1,0,278.54385,519.54484,0,1)"><img class="percorre-aula" src="img/paginas/filme/membros-aula-cel.webp" width="420" height="2528" alt="" loading="lazy"><img class="percorre-vit" src="img/paginas/filme/membros-vit-cel.webp" width="420" height="1306" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-d.webp" width="2200" height="1480" alt="Área de membros do Muse na prática, com dados de exemplo, no computador e no celular" loading="lazy"></div>
+        <div class="mp-texto"><h3><span lang="pt">Área de membros do Muse</span><span lang="en">Members area for Muse</span></h3><p><span lang="pt">Onde quem compra assiste às aulas. A compra aprovada libera o acesso, o login é por e-mail e o progresso fica salvo.</span><span lang="en">Where buyers watch the lessons. An approved purchase unlocks access, login is by email and progress is saved.</span></p><a class="ver" href="img/paginas/inteiras/membros-pc.webp" data-ver="membros"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </article>
+      <article class="mp l-gole" data-vivo>
+        <div class="luz" aria-hidden="true"></div>
+        <div class="ap3 mp-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-mon" style="width:1440px;height:810px;--alt:810px;--m:matrix3d(1.0132485,0.034638018,0,5.3240077e-05,0.0048415696,0.98697105,0,4.4014269e-06,0,0,1,0,276.3923,110.3474,0,1)"><img class="percorre" src="img/paginas/filme/gole-pc.webp" width="1120" height="3741" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.27126218,-0.01305006,0,-2.0058486e-05,-0.0069628149,0.30501027,0,-2.0633172e-06,0,0,1,0,1719.2138,935.12751,0,1)"><img class="percorre" src="img/paginas/filme/gole-cel.webp" width="420" height="4354" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-m.webp" width="2200" height="1480" alt="Loja Gole de Fé, no computador e no celular" loading="lazy"></div>
+        <div class="mp-texto"><h3>Gole de Fé</h3><p><span lang="pt">Loja virtual de canecas, na Nuvemshop.</span><span lang="en">Online mug store, on Nuvemshop.</span></p><span class="obra"><span lang="pt">Em construção</span><span lang="en">In progress</span></span><a class="ver" href="img/paginas/inteiras/gole-pc.webp" data-ver="gole"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </article>
+      <article class="mp l-concept" data-vivo>
+        <div class="luz" aria-hidden="true"></div>
+        <div class="ap3 mp-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.61406128,-0.021436788,0,-5.2815991e-05,-0.11328929,0.66834056,0,-3.4235552e-05,0,0,1,0,968.16379,279.34906,0,1)"><img class="percorre" src="img/paginas/filme/concept-pc.webp" width="1120" height="4356" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.5690155,0.015870224,0,3.9101083e-05,0.01248217,0.55807838,0,2.7306669e-06,0,0,1,0,278.54385,519.54484,0,1)"><img class="percorre" src="img/paginas/filme/concept-cel.webp" width="420" height="5166" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-d.webp" width="2200" height="1480" alt="Site do Evos Concept, no computador e no celular" loading="lazy"></div>
+        <div class="mp-texto"><h3>Evos Concept</h3><p><span lang="pt">Site de negócio local, com agendamento pelo WhatsApp.</span><span lang="en">Local business website, with booking over WhatsApp.</span></p><a class="ver" href="img/paginas/inteiras/concept-pc.webp" data-ver="concept"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </article>
+      <article class="mp l-clube" data-vivo>
+        <div class="luz" aria-hidden="true"></div>
+        <div class="ap3 mp-cena" data-l="2200" style="aspect-ratio:2200/1480"><div class="vao vao-not" style="width:1440px;height:900px;--alt:900px;--m:matrix3d(0.79036791,0.023201369,0,5.7163567e-05,0.041096686,0.72335538,0,-3.705367e-05,0,0,1,0,195.10568,268.93385,0,1)"><img class="percorre" src="img/paginas/filme/clube-pc.webp" width="1120" height="4931" alt="" loading="lazy"></div><div class="vao vao-cel" style="width:600px;height:1309px;--alt:1309px;--m:matrix3d(0.47192153,-0.015506433,0,-3.8204774e-05,-0.0063262846,0.54528562,0,2.6680722e-06,0,0,1,0,1594.258,516.93924,0,1)"><img class="percorre" src="img/paginas/filme/clube-cel.webp" width="420" height="5739" alt="" loading="lazy"></div><img class="i3" src="img/3d/palco-e.webp" width="2200" height="1480" alt="Página do Evos Community, no computador e no celular" loading="lazy"></div>
+        <div class="mp-texto"><h3>Evos Community</h3><p><span lang="pt">Página de um clube para convidadas, com entrada pelo WhatsApp.</span><span lang="en">Page for an invitation-only club, with sign-up over WhatsApp.</span></p><a class="ver" href="img/paginas/inteiras/clube-pc.webp" data-ver="clube"><span lang="pt">Ver a página inteira</span><span lang="en">See the full page</span></a></div>
+      </article>
+      </div>
+    </div>
+  </div>
+  <dialog id="inteira" class="inteira" aria-labelledby="inteira-nome">
+    <div class="inteira-topo vidro"><h3 id="inteira-nome"></h3>
+      <div class="in-troca" role="group" aria-label="Tela"><button type="button" data-tela="cel" aria-pressed="true"><span lang="pt">Celular</span><span lang="en">Phone</span></button><button type="button" data-tela="pc" aria-pressed="false"><span lang="pt">Computador</span><span lang="en">Desktop</span></button></div>
+      <button type="button" class="in-tocar" data-rolar><span class="in-para"><span lang="pt">Pausar</span><span lang="en">Pause</span></span><span class="in-segue"><span lang="pt">Rolar sozinha</span><span lang="en">Auto scroll</span></span></button>
+      <button type="button" data-fechar><span lang="pt">Fechar</span><span lang="en">Close</span></button><i class="in-avanco" aria-hidden="true"></i></div>
+    <figure data-pagina="mentoria" data-luz="l-mentoria" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Mentoria Evos Club</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/mentoria-pc.webp" width="1440" height="7300" style="background:url(img/paginas/filme/mentoria-pc.webp) top/100% auto no-repeat" alt="Página de venda da Mentoria Evos Club, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/mentoria-cel.webp" width="600" height="9440" alt="Página de venda da Mentoria Evos Club, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Imagem da página real, sem os depoimentos de clientes.</span><span lang="en">Image of the real page, without the client testimonials.</span></p>
+    </figure>
+    <figure data-pagina="muse" data-luz="l-muse" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Muse na prática</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/muse-pc.webp" width="1440" height="6241" style="background:url(img/paginas/filme/muse-pc.webp) top/100% auto no-repeat" alt="Página de venda do Muse na prática, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/muse-cel.webp" width="600" height="8070" style="background:url(img/paginas/filme/muse-cel.webp) top/100% auto no-repeat" alt="Página de venda do Muse na prática, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Imagem da página real.</span><span lang="en">Image of the real page.</span></p>
+    </figure>
+    <figure data-pagina="oficio" data-luz="l-oficio" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Faculdade Ofício</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/oficio-pc.webp" width="1440" height="3443" style="background:url(img/paginas/filme/oficio-pc.webp) top/100% auto no-repeat" alt="Página da Faculdade Ofício, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/oficio-cel.webp" width="600" height="5692" style="background:url(img/paginas/filme/oficio-cel.webp) top/100% auto no-repeat" alt="Página da Faculdade Ofício, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Projeto conceitual: faculdade fictícia, com cursos e valores de exemplo.</span><span lang="en">Concept project: a fictional college, with sample courses and prices.</span></p>
+    </figure>
+    <figure data-pagina="advocacia" data-luz="l-advocacia" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Quintela Serrat Advocacia</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/advocacia-pc.webp" width="1440" height="6293" style="background:url(img/paginas/filme/advocacia-pc.webp) top/100% auto no-repeat" alt="Página do escritório Quintela Serrat Advocacia, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/advocacia-cel.webp" width="600" height="14685" style="background:url(img/paginas/filme/advocacia-cel.webp) top/100% auto no-repeat" alt="Página do escritório Quintela Serrat Advocacia, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Projeto conceitual: escritório fictício, com texto informativo.</span><span lang="en">Concept project: a fictional law firm, with informational copy.</span></p>
+    </figure>
+    <figure data-pagina="colegio" data-luz="l-colegio" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Marlow Lane School</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/colegio-pc.webp" width="1440" height="3612" style="background:url(img/paginas/filme/colegio-pc.webp) top/100% auto no-repeat" alt="Página do colégio Marlow Lane, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/colegio-cel.webp" width="600" height="5620" style="background:url(img/paginas/filme/colegio-cel.webp) top/100% auto no-repeat" alt="Página do colégio Marlow Lane, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Projeto conceitual: colégio fictício, com turmas e valores de exemplo.</span><span lang="en">Concept project: a fictional school, with sample classes and fees.</span></p>
+    </figure>
+    <figure data-pagina="membros" data-luz="l-membros" hidden>
+      <figcaption class="so-leitor"><b class="in-nome"><span lang="pt">Área de membros do Muse</span><span lang="en">Members area for Muse</span></b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/membros-pc.webp" width="1440" height="3121" alt="Área de membros do Muse na prática, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/membros-cel.webp" width="600" height="5477" alt="Área de membros do Muse na prática, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Telas reais, com dados de exemplo.</span><span lang="en">Real screens, with sample data.</span></p>
+    </figure>
+    <figure data-pagina="gole" data-luz="l-gole" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Gole de Fé</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/gole-pc.webp" width="1440" height="4810" style="background:url(img/paginas/filme/gole-pc.webp) top/100% auto no-repeat" alt="Loja Gole de Fé, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/gole-cel.webp" width="600" height="6220" style="background:url(img/paginas/filme/gole-cel.webp) top/100% auto no-repeat" alt="Loja Gole de Fé, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Imagem da página real.</span><span lang="en">Image of the real page.</span></p>
+    </figure>
+    <figure data-pagina="concept" data-luz="l-concept" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Evos Concept</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/concept-pc.webp" width="1440" height="5600" style="background:url(img/paginas/filme/concept-pc.webp) top/100% auto no-repeat" alt="Site do Evos Concept, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/concept-cel.webp" width="600" height="7380" style="background:url(img/paginas/filme/concept-cel.webp) top/100% auto no-repeat" alt="Site do Evos Concept, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Imagem da página real, sem os depoimentos de clientes.</span><span lang="en">Image of the real page, without the client testimonials.</span></p>
+    </figure>
+    <figure data-pagina="clube" data-luz="l-clube" hidden>
+      <figcaption class="so-leitor"><b class="in-nome">Evos Community</b></figcaption>
+      <div class="in-pc vidro"><i class="in-barra" aria-hidden="true"></i><img src="img/paginas/inteiras/clube-pc.webp" width="1440" height="6340" style="background:url(img/paginas/filme/clube-pc.webp) top/100% auto no-repeat" alt="Página do Evos Community, inteira, no computador" loading="lazy"></div>
+      <div class="in-cel"><div class="in-fone"><img src="img/paginas/inteiras/clube-cel.webp" width="600" height="8198" style="background:url(img/paginas/filme/clube-cel.webp) top/100% auto no-repeat" alt="Página do Evos Community, inteira, no celular" loading="lazy"></div></div>
+      <p class="in-nota"><span lang="pt">Imagem da página real.</span><span lang="en">Image of the real page.</span></p>
+    </figure>
+  </dialog>
+</section>
+
+<section id="tambem" class="palco s-papel">
+  <div class="wrap">
+    <h2><span lang="pt">Também construí</span><span lang="en">Also built</span></h2>
+    <div class="feitos">
+      <article class="duo-gpt">
+        <div><p class="selo-ia"><span lang="pt">Sistema de IA</span><span lang="en">AI system</span></p>
+        <h3><span lang="pt">GPTs especializados</span><span lang="en">Specialized GPTs</span></h3>
+        <p><span lang="pt">GPTs alimentados com uma base própria, um para cada uso:</span><span lang="en">GPTs built on their own knowledge base, one for each use:</span></p></div>
+        <ul class="usos">
+          <li><strong><span lang="pt">Conteúdo.</span><span lang="en">Content.</span></strong> <span lang="pt">O método, o tom de voz e a visão da mentoria numa base só, para tudo que é conteúdo.</span><span lang="en">The mentorship's method, tone of voice and point of view in one base, for everything content.</span></li>
+          <li><strong><span lang="pt">Vendas.</span><span lang="en">Sales.</span></strong> <span lang="pt">Um com SPIN Selling e outro com NEPQ, para treinar a equipe.</span><span lang="en">One built on SPIN Selling and another on NEPQ, to train the sales team.</span></li>
+          <li><strong><span lang="pt">Clientes.</span><span lang="en">Clients.</span></strong> <span lang="pt">Um GPT por cliente de estratégia de conteúdo, para produzir mais rápido sem sair da estratégia.</span><span lang="en">One GPT per content strategy client, to produce faster without leaving the strategy.</span></li>
+        </ul>
+      </article>
+      <article class="auto-placa">
+        <div class="auto-topo"><div><p class="selo-auto"><span lang="pt">Automação</span><span lang="en">Automation</span></p>
+        <h3><span lang="pt">Automações em n8n, ManyChat e código</span><span lang="en">Automations in n8n, ManyChat and code</span></h3></div>
+        <p><span lang="pt">A ferramenta muda conforme o processo. Também entram Google Apps Script, webhooks e Python.</span><span lang="en">The tool changes with the process. Google Apps Script, webhooks and Python also come in.</span></p></div>
+        <figure class="n8-tela">
+          <p class="n8-nome"><b>n8n</b> <span lang="pt">Régua de cobrança</span><span lang="en">Payment reminders</span></p>
+          <div class="n8-rola" tabindex="0" role="img" aria-label="Fluxos da régua de cobrança no n8n: o envio diário lê as planilhas, decide quem avisar, busca o contato no CRM e envia o template no WhatsApp; as respostas chegam por webhook, os avisos de pagamento vão para a planilha e as mensagens saem uma de cada vez">
+<svg class="n8" viewBox="-34 0 2660 890" width="2660" height="890" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<path d="M110 110 H2486" class="n8-fio"/>
+<path d="M110 570 H1620 C1790 570 1760 440 1930 440 H2400" class="n8-fio"/>
+<path d="M110 570 H1620 C1790 570 1760 700 1930 700 H2460 C2512 700 2540 716 2540 760 C2540 822 2530 846 2480 846 H1900 C1850 846 1840 822 1840 780 C1840 716 1872 700 1930 700" class="n8-fio"/>
+<path d="M110 110 H2486" class="n8-luz n8-halo" pathLength="100" style="animation-delay:0s"/><path d="M110 110 H2486" class="n8-luz" pathLength="100" style="animation-delay:0s"/>
+<path d="M110 570 H1620 C1790 570 1760 440 1930 440 H2400" class="n8-luz n8-halo" pathLength="100" style="animation-delay:-3s"/><path d="M110 570 H1620 C1790 570 1760 440 1930 440 H2400" class="n8-luz" pathLength="100" style="animation-delay:-3s"/>
+<path d="M110 570 H1620 C1790 570 1760 700 1930 700 H2460 C2512 700 2540 716 2540 760 C2540 822 2530 846 2480 846 H1900 C1850 846 1840 822 1840 780 C1840 716 1872 700 1930 700" class="n8-luz n8-halo" pathLength="100" style="animation-delay:-7s"/><path d="M110 570 H1620 C1790 570 1760 700 1930 700 H2460 C2512 700 2540 716 2540 760 C2540 822 2530 846 2480 846 H1900 C1850 846 1840 822 1840 780 C1840 716 1872 700 1930 700" class="n8-luz" pathLength="100" style="animation-delay:-7s"/>
+<image href="img/n8n-nos.webp" width="2600" height="890"/>
+<circle cx="170" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="110" y="214" class="n8-t">Todo dia às 9h</text><text lang="en" x="110" y="214" class="n8-t">Every day, 9am</text>
+<circle cx="314" cy="110" r="9" class="n8-porta"/>
+<circle cx="434" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="374" y="214" class="n8-t">Parcelas</text><text lang="en" x="374" y="214" class="n8-t">Installments</text>
+<circle cx="578" cy="110" r="9" class="n8-porta"/>
+<circle cx="698" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="638" y="214" class="n8-t">Cadastro</text><text lang="en" x="638" y="214" class="n8-t">Records</text>
+<circle cx="842" cy="110" r="9" class="n8-porta"/>
+<circle cx="962" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="902" y="214" class="n8-t">Pagos</text><text lang="en" x="902" y="214" class="n8-t">Paid</text>
+<circle cx="1106" cy="110" r="9" class="n8-porta"/>
+<circle cx="1226" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="1166" y="214" class="n8-t">Log</text><text lang="en" x="1166" y="214" class="n8-t">Log</text>
+<circle cx="1370" cy="110" r="9" class="n8-porta"/>
+<circle cx="1490" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="1430" y="214" class="n8-t">Decide envios</text><text lang="en" x="1430" y="214" class="n8-t">Pick who to warn</text>
+<circle cx="1634" cy="110" r="9" class="n8-porta"/>
+<circle cx="1754" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="1694" y="214" class="n8-t">Busca contato</text><text lang="en" x="1694" y="214" class="n8-t">Find contact</text>
+<circle cx="1898" cy="110" r="9" class="n8-porta"/>
+<circle cx="2018" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="1958" y="214" class="n8-t">Monta envio</text><text lang="en" x="1958" y="214" class="n8-t">Build message</text>
+<circle cx="2162" cy="110" r="9" class="n8-porta"/>
+<circle cx="2282" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="2222" y="214" class="n8-t">Envia template</text><text lang="en" x="2222" y="214" class="n8-t">Send template</text>
+<circle cx="2426" cy="110" r="9" class="n8-porta"/>
+<circle cx="2546" cy="110" r="9" class="n8-porta"/>
+<text lang="pt" x="2486" y="214" class="n8-t">Registra no log</text><text lang="en" x="2486" y="214" class="n8-t">Write to log</text>
+<circle cx="170" cy="570" r="9" class="n8-porta"/>
+<text lang="pt" x="110" y="674" class="n8-t">Recebe webhook</text><text lang="en" x="110" y="674" class="n8-t">Webhook received</text>
+<circle cx="340" cy="570" r="9" class="n8-porta"/>
+<circle cx="460" cy="570" r="9" class="n8-porta"/>
+<text lang="pt" x="400" y="674" class="n8-t">Parcelas</text><text lang="en" x="400" y="674" class="n8-t">Installments</text>
+<circle cx="630" cy="570" r="9" class="n8-porta"/>
+<circle cx="750" cy="570" r="9" class="n8-porta"/>
+<text lang="pt" x="690" y="674" class="n8-t">Cadastro</text><text lang="en" x="690" y="674" class="n8-t">Records</text>
+<circle cx="920" cy="570" r="9" class="n8-porta"/>
+<circle cx="1040" cy="570" r="9" class="n8-porta"/>
+<text lang="pt" x="980" y="674" class="n8-t">Pagos</text><text lang="en" x="980" y="674" class="n8-t">Paid</text>
+<circle cx="1210" cy="570" r="9" class="n8-porta"/>
+<circle cx="1330" cy="570" r="9" class="n8-porta"/>
+<text lang="pt" x="1270" y="674" class="n8-t">Monta resposta</text><text lang="en" x="1270" y="674" class="n8-t">Build reply</text>
+<circle cx="1500" cy="570" r="9" class="n8-porta"/>
+<circle cx="1620" cy="570" r="9" class="n8-porta"/>
+<text lang="pt" x="1560" y="674" class="n8-t">É aviso de</text><text lang="pt" x="1560" y="707" class="n8-t">pagamento?</text><text lang="en" x="1560" y="674" class="n8-t">Payment</text><text lang="en" x="1560" y="707" class="n8-t">notice?</text>
+<circle cx="1930" cy="440" r="9" class="n8-porta"/>
+<circle cx="2050" cy="440" r="9" class="n8-porta"/>
+<text lang="pt" x="1990" y="544" class="n8-t">Só o que vai</text><text lang="pt" x="1990" y="577" class="n8-t">na planilha</text><text lang="en" x="1990" y="544" class="n8-t">Only what the</text><text lang="en" x="1990" y="577" class="n8-t">sheet needs</text>
+<circle cx="2340" cy="440" r="9" class="n8-porta"/>
+<circle cx="2460" cy="440" r="9" class="n8-porta"/>
+<text lang="pt" x="2400" y="544" class="n8-t">Registra aviso</text><text lang="en" x="2400" y="544" class="n8-t">Log notice</text>
+<circle cx="1930" cy="700" r="9" class="n8-porta"/>
+<circle cx="2050" cy="700" r="9" class="n8-porta"/>
+<text lang="pt" x="1990" y="804" class="n8-t">Uma de cada vez</text><text lang="en" x="1990" y="804" class="n8-t">One at a time</text>
+<circle cx="2340" cy="700" r="9" class="n8-porta"/>
+<circle cx="2460" cy="700" r="9" class="n8-porta"/>
+<text lang="pt" x="2400" y="804" class="n8-t">Envia mensagem</text><text lang="en" x="2400" y="804" class="n8-t">Send message</text>
+<text lang="pt" x="50" y="26" class="n8-r">Envio diário</text><text lang="en" x="50" y="26" class="n8-r">Daily send</text>
+<text lang="pt" x="50" y="486" class="n8-r">Respostas</text><text lang="en" x="50" y="486" class="n8-r">Replies</text>
+</svg>
+          </div>
+          <figcaption><span lang="pt">Os fluxos reais da régua, redesenhados sem os dados. Todo dia ele escolhe quem avisar e manda a mensagem. Quando a pessoa responde, registra quem avisou que pagou e envia o código pedido.</span><span lang="en">The real flows behind the reminders, redrawn without the data. Every day it picks who to warn and sends the message. When the person replies, it logs payment notices and sends the code they asked for.</span></figcaption>
+        </figure>
+      </article>
+      <svg width="0" height="0" class="so-def" aria-hidden="true"><defs><pattern id="mc-pontos" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="rgba(44,26,18,.18)"/></pattern></defs></svg>
+      <div class="auto-trio">
+      <article class="auto-cartao">
+        <p class="selo-auto">ManyChat</p>
+        <h3><span lang="pt">Do comentário ao contato</span><span lang="en">From comment to contact</span></h3>
+        <p class="mc-txt"><span lang="pt">Dois anos de automações de conversa: entregaram iscas digitais, documentos, informações e aberturas de evento para quem comentou ou mandou mensagem. Mais de 2&nbsp;mil leads entraram por elas, e o número real é maior: a base foi limpa algumas vezes para caber no limite do plano.</span><span lang="en">Two years of conversation automations: they delivered lead magnets, documents, information and event openings to people who commented or sent a message. More than 2,000 leads came in through them, and the real number is higher: the base was cleaned a few times to fit the plan's limit.</span></p>
+        <svg class="fluxo-ds" viewBox="0 0 320 382" width="320" height="382" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="382" rx="10" fill="url(#mc-pontos)" aria-hidden="true"/>
+<path d="M83 58 C83 82 237 66 237 90" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M83 58 C83 82 237 66 237 90" pathLength="100" style="animation-delay:0.0s" aria-hidden="true"/><circle cx="83" cy="58" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="237" cy="90" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M237 136 C237 160 83 144 83 168" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M237 136 C237 160 83 144 83 168" pathLength="100" style="animation-delay:1.3s" aria-hidden="true"/><circle cx="237" cy="136" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="83" cy="168" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M83 214 C83 238 237 222 237 246" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M83 214 C83 238 237 222 237 246" pathLength="100" style="animation-delay:2.6s" aria-hidden="true"/><circle cx="83" cy="214" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="237" cy="246" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M237 292 C237 316 83 300 83 324" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M237 292 C237 316 83 300 83 324" pathLength="100" style="animation-delay:3.9s" aria-hidden="true"/><circle cx="237" cy="292" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="83" cy="324" r="2" fill="#A8968A" aria-hidden="true"/>
+<rect x="8" y="12" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="25" width="7" height="7" rx="1.6" fill="#B85A2E" aria-hidden="true"/>
+<text lang="pt" x="34" y="32" class="fd-t">Comenta ou chama</text><text lang="pt" x="34" y="47" class="fd-s">palavra-chave</text>
+<text lang="en" x="34" y="32" class="fd-t">Comments or DMs</text><text lang="en" x="34" y="47" class="fd-s">keyword</text>
+<rect x="162" y="90" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="174" y="103" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="188" y="110" class="fd-t">Responde</text><text lang="pt" x="188" y="125" class="fd-s">na hora</text>
+<text lang="en" x="188" y="110" class="fd-t">Replies</text><text lang="en" x="188" y="125" class="fd-s">instantly</text>
+<rect x="8" y="168" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="181" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="34" y="188" class="fd-t">Entrega</text><text lang="pt" x="34" y="203" class="fd-s">isca, doc, evento</text>
+<text lang="en" x="34" y="188" class="fd-t">Delivers</text><text lang="en" x="34" y="203" class="fd-s">magnet, doc, event</text>
+<rect x="162" y="246" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="174" y="259" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="188" y="266" class="fd-t">Capta</text><text lang="pt" x="188" y="281" class="fd-s">contato</text>
+<text lang="en" x="188" y="266" class="fd-t">Captures</text><text lang="en" x="188" y="281" class="fd-s">contact</text>
+<rect x="8" y="324" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="337" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="34" y="344" class="fd-t">Próximo passo</text><text lang="pt" x="34" y="359" class="fd-s">funil</text>
+<text lang="en" x="34" y="344" class="fd-t">Next step</text><text lang="en" x="34" y="359" class="fd-s">funnel</text>
+</svg>
+      </article>
+      <article class="auto-cartao">
+        <p class="selo-auto"><span lang="pt">Google Apps Script e API</span><span lang="en">Google Apps Script and API</span></p>
+        <h3><span lang="pt">Da aplicação ao funil</span><span lang="en">From application to pipeline</span></h3>
+        <p><span lang="pt">O formulário de aplicação da mentoria grava cada resposta na planilha, avisa a equipe por e-mail, cria o contato no CRM com a origem e abre o negócio no funil. Se o CRM falhar, o lead continua na planilha e a equipe recebe um aviso.</span><span lang="en">The mentorship application form saves each answer to the sheet, emails the team, creates the contact in the CRM with its source and opens the deal in the pipeline. If the CRM fails, the lead stays in the sheet and the team gets an alert.</span></p>
+        <svg class="fluxo-ds" viewBox="0 0 320 382" width="320" height="382" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="382" rx="10" fill="url(#mc-pontos)" aria-hidden="true"/>
+<path d="M83 58 C83 82 237 66 237 90" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M83 58 C83 82 237 66 237 90" pathLength="100" style="animation-delay:0.0s" aria-hidden="true"/><circle cx="83" cy="58" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="237" cy="90" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M237 136 C237 160 83 144 83 168" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M237 136 C237 160 83 144 83 168" pathLength="100" style="animation-delay:1.3s" aria-hidden="true"/><circle cx="237" cy="136" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="83" cy="168" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M83 214 C83 238 237 222 237 246" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M83 214 C83 238 237 222 237 246" pathLength="100" style="animation-delay:2.6s" aria-hidden="true"/><circle cx="83" cy="214" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="237" cy="246" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M237 292 C237 316 83 300 83 324" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M237 292 C237 316 83 300 83 324" pathLength="100" style="animation-delay:3.9s" aria-hidden="true"/><circle cx="237" cy="292" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="83" cy="324" r="2" fill="#A8968A" aria-hidden="true"/>
+<rect x="8" y="12" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="25" width="7" height="7" rx="1.6" fill="#B85A2E" aria-hidden="true"/>
+<text lang="pt" x="34" y="32" class="fd-t">Aplica</text><text lang="pt" x="34" y="47" class="fd-s">formulário</text>
+<text lang="en" x="34" y="32" class="fd-t">Applies</text><text lang="en" x="34" y="47" class="fd-s">form</text>
+<rect x="162" y="90" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="174" y="103" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="188" y="110" class="fd-t">Grava</text><text lang="pt" x="188" y="125" class="fd-s">planilha</text>
+<text lang="en" x="188" y="110" class="fd-t">Saves</text><text lang="en" x="188" y="125" class="fd-s">spreadsheet</text>
+<rect x="8" y="168" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="181" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="34" y="188" class="fd-t">Avisa a equipe</text><text lang="pt" x="34" y="203" class="fd-s">e-mail</text>
+<text lang="en" x="34" y="188" class="fd-t">Alerts the team</text><text lang="en" x="34" y="203" class="fd-s">email</text>
+<rect x="162" y="246" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="174" y="259" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="188" y="266" class="fd-t">Cria o contato</text><text lang="pt" x="188" y="281" class="fd-s">CRM, com origem</text>
+<text lang="en" x="188" y="266" class="fd-t">Adds the contact</text><text lang="en" x="188" y="281" class="fd-s">CRM, with source</text>
+<rect x="8" y="324" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="337" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="34" y="344" class="fd-t">Abre o negócio</text><text lang="pt" x="34" y="359" class="fd-s">funil de vendas</text>
+<text lang="en" x="34" y="344" class="fd-t">Opens the deal</text><text lang="en" x="34" y="359" class="fd-s">sales pipeline</text>
+</svg>
+      </article>
+      <article class="auto-cartao">
+        <p class="selo-auto"><span lang="pt">Webhook do checkout</span><span lang="en">Checkout webhook</span></p>
+        <h3><span lang="pt">Da compra ao acesso</span><span lang="en">From purchase to access</span></h3>
+        <p><span lang="pt">O checkout avisa que a compra foi aprovada, o acesso à área de membros é liberado e o link de entrada vai por e-mail. Se houver reembolso, o acesso é retirado.</span><span lang="en">The checkout reports an approved purchase, access to the members area is released and the login link goes out by email. If there is a refund, access is removed.</span></p>
+        <svg class="fluxo-ds" viewBox="0 0 320 382" width="320" height="382" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="382" rx="10" fill="url(#mc-pontos)" aria-hidden="true"/>
+<path d="M83 58 C83 82 237 66 237 90" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M83 58 C83 82 237 66 237 90" pathLength="100" style="animation-delay:0.0s" aria-hidden="true"/><circle cx="83" cy="58" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="237" cy="90" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M237 136 C237 160 83 144 83 168" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M237 136 C237 160 83 144 83 168" pathLength="100" style="animation-delay:1.3s" aria-hidden="true"/><circle cx="237" cy="136" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="83" cy="168" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M83 214 C83 238 237 222 237 246" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M83 214 C83 238 237 222 237 246" pathLength="100" style="animation-delay:2.6s" aria-hidden="true"/><circle cx="83" cy="214" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="237" cy="246" r="2" fill="#A8968A" aria-hidden="true"/>
+<path d="M237 292 C237 316 83 300 83 324" fill="none" stroke="#A8968A" stroke-width="1" aria-hidden="true"/><path class="fd-luz" d="M237 292 C237 316 83 300 83 324" pathLength="100" style="animation-delay:3.9s" aria-hidden="true"/><circle cx="237" cy="292" r="2" fill="#A8968A" aria-hidden="true"/><circle cx="83" cy="324" r="2" fill="#A8968A" aria-hidden="true"/>
+<rect x="8" y="12" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="25" width="7" height="7" rx="1.6" fill="#B85A2E" aria-hidden="true"/>
+<text lang="pt" x="34" y="32" class="fd-t">Compra aprovada</text><text lang="pt" x="34" y="47" class="fd-s">checkout</text>
+<text lang="en" x="34" y="32" class="fd-t">Purchase approved</text><text lang="en" x="34" y="47" class="fd-s">checkout</text>
+<rect x="162" y="90" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="174" y="103" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="188" y="110" class="fd-t">Recebe o aviso</text><text lang="pt" x="188" y="125" class="fd-s">webhook</text>
+<text lang="en" x="188" y="110" class="fd-t">Gets the notice</text><text lang="en" x="188" y="125" class="fd-s">webhook</text>
+<rect x="8" y="168" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="181" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="34" y="188" class="fd-t">Libera o acesso</text><text lang="pt" x="34" y="203" class="fd-s">área de membros</text>
+<text lang="en" x="34" y="188" class="fd-t">Releases access</text><text lang="en" x="34" y="203" class="fd-s">members area</text>
+<rect x="162" y="246" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="174" y="259" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="188" y="266" class="fd-t">Envia o link</text><text lang="pt" x="188" y="281" class="fd-s">e-mail</text>
+<text lang="en" x="188" y="266" class="fd-t">Sends the link</text><text lang="en" x="188" y="281" class="fd-s">email</text>
+<rect x="8" y="324" width="150" height="46" rx="8" fill="#FAF6F1" stroke="#A8968A" stroke-width="1"/><rect x="20" y="337" width="7" height="7" rx="1.6" fill="#2C1A12" aria-hidden="true"/>
+<text lang="pt" x="34" y="344" class="fd-t">Se reembolsar</text><text lang="pt" x="34" y="359" class="fd-s">o acesso sai</text>
+<text lang="en" x="34" y="344" class="fd-t">If refunded</text><text lang="en" x="34" y="359" class="fd-s">access is removed</text>
+</svg>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="origem" class="palco s-noite">
+  <div class="wrap origem-grade">
+    <div class="retrato-carta"><img src="img/gabi-verde.jpg" width="1000" height="1501" alt="Retrato de Gabriella Grecco" loading="lazy"></div>
+    <div>
+      <h2><span lang="pt">Antes da tecnologia, a operação</span><span lang="en">Before the tech, the business</span></h2>
+      <ol class="decisoes">
+          <li>
+            <strong><span lang="pt">Dona de negócio.</span><span lang="en">Business owner.</span></strong>
+            <span lang="pt">Cinco anos com clínica própria, liderando equipe e operação.</span>
+            <span lang="en">Five years running my own clinic, leading the team and the operation.</span>
+          </li>
+          <li>
+            <strong><span lang="pt">Conteúdo.</span><span lang="en">Content.</span></strong>
+            <span lang="pt">Liderei a estratégia orgânica das aberturas de carrinho de uma operação, sem tráfego pago.</span>
+            <span lang="en">I led the organic strategy for an operation's enrollment windows, with no paid traffic.</span>
+          </li>
+          <li>
+            <strong><span lang="pt">Comercial.</span><span lang="en">Sales.</span></strong>
+            <span lang="pt">Qualifiquei e fechei vendas de alto ticket como SDR e closer, antes de construir o agente que automatiza a primeira parte desse caminho.</span>
+            <span lang="en">I qualified and closed high-ticket sales as an SDR and closer, before building the agent that automates the first part of that path.</span>
+          </li>
+        </ol>
+      <p class="nota"><span lang="pt">Hoje sou Head de Marketing do ecossistema Evos, onde construí o agente, os GPTs e a régua.</span><span lang="en">Today I'm Head of Marketing at the Evos ecosystem, where I built the agent, the GPTs and the payment reminders.</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="palco s-papel">
+  <div class="wrap como-grade">
+    <div><h2><span lang="pt">Como eu construo</span><span lang="en">How I build</span></h2><p class="lide"><span lang="pt">Construo com agentes de código. Eu defino o problema, as regras e a arquitetura, e testo antes de colocar no ar.</span><span lang="en">I build with coding agents. I define the problem, the rules and the architecture, and I test before anything goes live.</span></p></div>
+    <dl class="stack">
+          <dt><span lang="pt">IA</span><span lang="en">AI</span></dt>
+          <dd><span lang="pt">Claude API · OpenAI · agentes no Clint · GPTs personalizados</span><span lang="en">Claude API · OpenAI · Clint agents · custom GPTs</span></dd>
+          <dt><span lang="pt">Automação</span><span lang="en">Automation</span></dt>
+          <dd>n8n · ManyChat · Zapier · Google Apps Script · Webhooks · WhatsApp API</dd>
+          <dt><span lang="pt">Produto</span><span lang="en">Product</span></dt>
+          <dd>Next.js · TypeScript · Supabase · PostgreSQL · Prisma · Vercel · GitHub</dd>
+          <dt><span lang="pt">Aquisição</span><span lang="en">Acquisition</span></dt>
+          <dd>Meta Ads · Google Ads · GTM · Google Analytics</dd>
+        </dl>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <p class="palco-nome"><span lang="pt">Contato</span><span lang="en">Contact</span></p>
+    <h2><span lang="pt"><i>Aberta a vagas</i> <b>de IA aplicada.</b></span><span lang="en"><i>Open to</i> <b>applied AI roles.</b></span></h2>
+    <ul class="contatos">
+      <li><a href="mailto:gabriella-grecco@hotmail.com"><span>E-mail</span>gabriella-grecco@hotmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/gabriellagrecco"><span>LinkedIn</span>linkedin.com/in/gabriellagrecco</a></li>
+      <li><a href="https://github.com/gabriellagrecco"><span>GitHub</span>github.com/gabriellagrecco</a></li>
+    </ul>
+    <p class="rodape">© 2026 Gabriella Grecco</p>
+  </div>
+</section>
+
+</main>
+<script>
+document.getElementById('idioma').addEventListener('click',function(){
+  var novo=document.documentElement.lang==='pt'?'en':'pt';
+  document.documentElement.lang=novo;
+  var u=new URL(location.href);u.searchParams.set('lang',novo);history.replaceState(null,'',u);
+  document.dispatchEvent(new Event('idioma'));
+});
+</script>
+<script src="movimento.js?v=2026-12-27n"></script>
+<script type="module">
+import { montar } from './reprodutor.js';
+montar(document.getElementById('reprodutor'));
+</script>
+</body>
+</html>
